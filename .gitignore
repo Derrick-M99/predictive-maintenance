@@ -1,42 +1,26 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
 *.pyo
 *.pyd
-
-# Virtual environments
-venv/
+.Python
 .venv/
+venv/
 env/
 .env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Distribution / packaging
-build/
-dist/
-*.egg-info/
-.eggs/
+# Raw data stays local
+data/*
+!data/.gitkeep
 
-# Jupyter
-.ipynb_checkpoints/
+# Local working/reference artifacts
+Predictive_Maintenance_Project_Book.docx
+outputs/linkedin_hero.png
 
-# IDE
-.vscode/
-.idea/
-*.swp
-
-# OS
+# OS/editor files
 .DS_Store
 Thumbs.db
-
-# Large data files
-*.zip
-*.tar.gz
-*.tar.bz2
-data/*.txt
-data/*.csv
-data/*.h5
-data/*.parquet
-
-# Outputs
-outputs/
+.vscode/
+.idea/

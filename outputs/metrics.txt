@@ -1,0 +1,8 @@
+Predictive Maintenance Model Results
+====================================
+Engines in dataset: 100
+Training rows after feature engineering: 16,241
+RMSE: 15.16 cycles
+MAE: 10.35 cycles
+R-squared: 0.868
+Average early warning: 30.1 cycles before failure
